@@ -6,6 +6,9 @@ Sponsors or Patrons who contribute $5 per month will get access to pre-release (
 
 # Changelog
 
+__v2.4.0:__
+> - Added Ragdoll Mass Percentage in Game Options.
+
 __v2.3.10:__
 > - Fix faction class being accidentally overridden when spawning NPCs.
 
